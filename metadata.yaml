@@ -2,5 +2,7 @@ homepage: "https://whichnumber.app"
 documentation: "https://github.com/LucianoGuerin/whichnumber-gtm-template#readme"
 versions:
   # Latest version
+  - sha: c3e4b5d0d3e01752223c35484a3c2bfa3aa0570e
+    changeNotes: Clearer steps to find the company ID.
   - sha: cb64e2a69af5f26eff6106a2315388adb56c9439
     changeNotes: First version.

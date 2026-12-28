@@ -39,7 +39,7 @@ ___TEMPLATE_PARAMETERS___
     "name": "companyId",
     "displayName": "Company ID",
     "simpleValueType": true,
-    "help": "In WhichNumber, open Launchpad, Install the script. The company ID starts with co_.",
+    "help": "In WhichNumber, open Numbers, Website number swap, and copy the snippet. The company ID is the part that starts with co_.",
     "valueValidators": [
       {
         "type": "NON_EMPTY"

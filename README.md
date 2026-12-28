@@ -6,7 +6,7 @@ You need a WhichNumber account: https://whichnumber.app
 
 ## Setup
 
-1. In WhichNumber, open Launchpad, Install the script, and copy your company ID. It starts with `co_`.
+1. In WhichNumber, open Numbers, Website number swap, and click Copy Snippet. Your company ID is the part of the snippet that starts with `co_`.
 2. In Google Tag Manager, open Tags, New, Tag Configuration, and pick **WhichNumber Call Tracking** from the Community Template Gallery.
 3. Paste your company ID. Keep the address at app.whichnumber.app.
 4. Trigger: **All Pages** (Initialization or Page View).
